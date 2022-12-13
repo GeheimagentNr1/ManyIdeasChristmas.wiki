@@ -1,1 +1,1 @@
-- Add 10 cute christmas decoration blocks
+- Add 10 cute Christmas decoration blocks
