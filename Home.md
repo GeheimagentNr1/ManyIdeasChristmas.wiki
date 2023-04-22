@@ -1,7 +1,7 @@
 Welcome to the ManyIdeas Christmas wiki!  
 
 This is a Minecraft Forge mod.  
-It can be found on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/manyideas-christmas).
+It can be found on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/manyideas-christmas) and [Modrinth](https://modrinth.com/mod/manyideas-christmas).  
 
 ## Support
 Support                   | Supported Minecraft Versions
